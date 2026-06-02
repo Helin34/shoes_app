@@ -26,7 +26,7 @@ Amaç, gerçek bir e-commerce deneyimine yakın **temiz, responsive ve modern bi
 - TypeScript  
 - Tailwind CSS  
 - React Router  
-- Redux / Context API (kullanıldıysa)
+- Redux / Context API 
 
 ---
 
